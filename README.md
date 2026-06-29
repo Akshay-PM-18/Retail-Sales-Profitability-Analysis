@@ -85,4 +85,4 @@ Power BI Dashboard Development
 
 Akshay P M
 
-Aspiring Data Analyst | SQL | Python | Power BI | Excel
+Data Analyst | SQL | Python | Power BI | Excel
