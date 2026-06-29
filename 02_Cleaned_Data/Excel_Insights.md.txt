@@ -1,0 +1,13 @@
+# Excel Profiling Insights
+
+1. Technology generated the highest sales and profit.
+
+2. Furniture generated strong sales but showed low profit margins.
+
+3. Furniture had the highest average discount among all categories.
+
+4. Consumer segment generated the highest revenue and profit.
+
+5. EMEA region showed weak profitability relative to revenue and requires further investigation.
+
+6. Southeast Asia demonstrated strong profitability and operational efficiency.
