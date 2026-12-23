@@ -1,4 +1,4 @@
-# Amazon Sales Analytics End-to-End Data Analysis Project
+# Retail Sales & Profitability Analysis 
 
 ## Project Overview
 
